@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="platform" table="x_snc_qpr_analyt_0_qpr_dashboard_metadata" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>platform</element>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:28</sys_created_on>
+            <sys_customer_update>false</sys_customer_update>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>platform</sys_name>
+            <sys_package display_value="QPR Analytics" source="x_snc_qpr_analyt_0">82b28cb83bd876908da885ae53e45adc</sys_package>
+            <sys_policy/>
+            <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+            <sys_scope display_value="QPR Analytics">82b28cb83bd876908da885ae53e45adc</sys_scope>
+            <sys_update_name>sys_choice_x_snc_qpr_analyt_0_qpr_dashboard_metadata_platform</sys_update_name>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:28</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>platform</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Next Experience</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:52:18</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:52:18</sys_updated_on>
+            <value>Next Experience</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>platform</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Usage Intelligence</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:52:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:52:21</sys_updated_on>
+            <value>Usage Intelligence</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>platform</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>UTG Tableau</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:52:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:52:22</sys_updated_on>
+            <value>UTG Tableau</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>platform</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>BuildTools</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:28</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:37:01</sys_updated_on>
+            <value>buildtools</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>platform</element>
+            <hint/>
+            <inactive>true</inactive>
+            <label>Green</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:34</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:37:01</sys_updated_on>
+            <value>Green</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>platform</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Microstrategy</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:28</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:37:01</sys_updated_on>
+            <value>microstrategy</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>platform</element>
+            <hint/>
+            <inactive>true</inactive>
+            <label>Red</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:34</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:37:01</sys_updated_on>
+            <value>Red</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>platform</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Next Experience</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:28</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:37:01</sys_updated_on>
+            <value>next_experience</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>platform</element>
+            <hint/>
+            <inactive>true</inactive>
+            <label>Yellow</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:35</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:37:01</sys_updated_on>
+            <value>Yellow</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>platform</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>NowSupport</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:28</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:37:01</sys_updated_on>
+            <value>nowsupport</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>platform</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>PowerBI</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:28</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:37:01</sys_updated_on>
+            <value>powerbi</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>platform</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Tableau</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:28</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:37:01</sys_updated_on>
+            <value>tableau</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>platform</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Usage Intelligence</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>6</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:28</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:37:01</sys_updated_on>
+            <value>usage_intelligence</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>platform</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>UTG Tableau</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>7</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:28</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:37:01</sys_updated_on>
+            <value>utg_tableau</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>platform</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Next Experience</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>8</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:52:18</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:52:18</sys_updated_on>
+            <value>Next Experience</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>platform</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Usage Intelligence</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>9</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:52:21</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:52:21</sys_updated_on>
+            <value>Usage Intelligence</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>platform</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>UTG Tableau</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:52:22</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:52:22</sys_updated_on>
+            <value>UTG Tableau</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

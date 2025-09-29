@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="" section_id="50d218783b1c76908da885ae53e45aea" sys_domain="286a0d20db697050c1b843c813961957" table="x_snc_qpr_analyt_0_qpr_dashboard_metadata" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>parent_dashboard_name</element>
+            <position>0</position>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:34:30</sys_created_on>
+            <sys_id>50d218783b1c76908da885ae53e45aee</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_qpr_analyt_0_qpr_dashboard_metadata" sys_domain="286a0d20db697050c1b843c813961957" view="Default view">50d218783b1c76908da885ae53e45aea</sys_ui_section>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:34:30</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>dashboard_id</element>
+            <position>1</position>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:34:30</sys_created_on>
+            <sys_id>94d218783b1c76908da885ae53e45aee</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_qpr_analyt_0_qpr_dashboard_metadata" sys_domain="286a0d20db697050c1b843c813961957" view="Default view">50d218783b1c76908da885ae53e45aea</sys_ui_section>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:34:30</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>dashboard_name</element>
+            <position>2</position>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:34:30</sys_created_on>
+            <sys_id>d8d218783b1c76908da885ae53e45aee</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_qpr_analyt_0_qpr_dashboard_metadata" sys_domain="286a0d20db697050c1b843c813961957" view="Default view">50d218783b1c76908da885ae53e45aea</sys_ui_section>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:34:30</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>3</position>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:34:30</sys_created_on>
+            <sys_id>10d218783b1c76908da885ae53e45aef</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_qpr_analyt_0_qpr_dashboard_metadata" sys_domain="286a0d20db697050c1b843c813961957" view="Default view">50d218783b1c76908da885ae53e45aea</sys_ui_section>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:34:30</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>platform</element>
+            <position>4</position>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:34:30</sys_created_on>
+            <sys_id>54d218783b1c76908da885ae53e45aef</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_qpr_analyt_0_qpr_dashboard_metadata" sys_domain="286a0d20db697050c1b843c813961957" view="Default view">50d218783b1c76908da885ae53e45aea</sys_ui_section>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:34:30</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>product_manager</element>
+            <position>5</position>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:34:30</sys_created_on>
+            <sys_id>98d218783b1c76908da885ae53e45aef</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_qpr_analyt_0_qpr_dashboard_metadata" sys_domain="286a0d20db697050c1b843c813961957" view="Default view">50d218783b1c76908da885ae53e45aea</sys_ui_section>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:34:30</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption/>
+            <header>false</header>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:34:29</sys_created_on>
+            <sys_customer_update>false</sys_customer_update>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_id>50d218783b1c76908da885ae53e45aea</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</sys_name>
+            <sys_overrides caption="NULL" display_value="" name="x_snc_qpr_analyt_0_qpr_dashboard_metadata" sys_domain="global" view="Default view">25ed40b03b1c76908da885ae53e45ac6</sys_overrides>
+            <sys_package display_value="QPR Analytics" source="x_snc_qpr_analyt_0">82b28cb83bd876908da885ae53e45adc</sys_package>
+            <sys_policy/>
+            <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+            <sys_scope display_value="QPR Analytics">82b28cb83bd876908da885ae53e45adc</sys_scope>
+            <sys_update_name>sys_ui_section_50d218783b1c76908da885ae53e45aea</sys_update_name>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:34:29</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="QPR Analytics">82b28cb83bd876908da885ae53e45adc</application>
+        <comments/>
+        <disposition>0</disposition>
+        <file_path/>
+        <instance_id>d9af9b1bdbb33acc4f035d00cf9619f3</instance_id>
+        <instance_name>surfbidev</instance_name>
+        <name>sys_ui_section_50d218783b1c76908da885ae53e45aea</name>
+        <order/>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="50d218783b1c76908da885ae53e45aea" sys_domain="286a0d20db697050c1b843c813961957" table="x_snc_qpr_analyt_0_qpr_dashboard_metadata" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>parent_dashboard_name</element><position>0</position><sys_created_by>shivamkumar.dubey</sys_created_by><sys_created_on>2025-09-27 12:34:30</sys_created_on><sys_id>50d218783b1c76908da885ae53e45aee</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_snc_qpr_analyt_0_qpr_dashboard_metadata" sys_domain="286a0d20db697050c1b843c813961957" view="Default view">50d218783b1c76908da885ae53e45aea</sys_ui_section><sys_updated_by>shivamkumar.dubey</sys_updated_by><sys_updated_on>2025-09-27 12:34:30</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>dashboard_id</element><position>1</position><sys_created_by>shivamkumar.dubey</sys_created_by><sys_created_on>2025-09-27 12:34:30</sys_created_on><sys_id>94d218783b1c76908da885ae53e45aee</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_snc_qpr_analyt_0_qpr_dashboard_metadata" sys_domain="286a0d20db697050c1b843c813961957" view="Default view">50d218783b1c76908da885ae53e45aea</sys_ui_section><sys_updated_by>shivamkumar.dubey</sys_updated_by><sys_updated_on>2025-09-27 12:34:30</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>dashboard_name</element><position>2</position><sys_created_by>shivamkumar.dubey</sys_created_by><sys_created_on>2025-09-27 12:34:30</sys_created_on><sys_id>d8d218783b1c76908da885ae53e45aee</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_snc_qpr_analyt_0_qpr_dashboard_metadata" sys_domain="286a0d20db697050c1b843c813961957" view="Default view">50d218783b1c76908da885ae53e45aea</sys_ui_section><sys_updated_by>shivamkumar.dubey</sys_updated_by><sys_updated_on>2025-09-27 12:34:30</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>3</position><sys_created_by>shivamkumar.dubey</sys_created_by><sys_created_on>2025-09-27 12:34:30</sys_created_on><sys_id>10d218783b1c76908da885ae53e45aef</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_snc_qpr_analyt_0_qpr_dashboard_metadata" sys_domain="286a0d20db697050c1b843c813961957" view="Default view">50d218783b1c76908da885ae53e45aea</sys_ui_section><sys_updated_by>shivamkumar.dubey</sys_updated_by><sys_updated_on>2025-09-27 12:34:30</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>platform</element><position>4</position><sys_created_by>shivamkumar.dubey</sys_created_by><sys_created_on>2025-09-27 12:34:30</sys_created_on><sys_id>54d218783b1c76908da885ae53e45aef</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_snc_qpr_analyt_0_qpr_dashboard_metadata" sys_domain="286a0d20db697050c1b843c813961957" view="Default view">50d218783b1c76908da885ae53e45aea</sys_ui_section><sys_updated_by>shivamkumar.dubey</sys_updated_by><sys_updated_on>2025-09-27 12:34:30</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>product_manager</element><position>5</position><sys_created_by>shivamkumar.dubey</sys_created_by><sys_created_on>2025-09-27 12:34:30</sys_created_on><sys_id>98d218783b1c76908da885ae53e45aef</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_snc_qpr_analyt_0_qpr_dashboard_metadata" sys_domain="286a0d20db697050c1b843c813961957" view="Default view">50d218783b1c76908da885ae53e45aea</sys_ui_section><sys_updated_by>shivamkumar.dubey</sys_updated_by><sys_updated_on>2025-09-27 12:34:30</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>shivamkumar.dubey</sys_created_by><sys_created_on>2025-09-27 12:34:29</sys_created_on><sys_customer_update>false</sys_customer_update><sys_domain>286a0d20db697050c1b843c813961957</sys_domain><sys_domain_path>!!!/+*^/</sys_domain_path><sys_id>50d218783b1c76908da885ae53e45aea</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</sys_name><sys_overrides caption="NULL" display_value="" name="x_snc_qpr_analyt_0_qpr_dashboard_metadata" sys_domain="global" view="Default view">25ed40b03b1c76908da885ae53e45ac6</sys_overrides><sys_package display_value="QPR Analytics" source="x_snc_qpr_analyt_0">82b28cb83bd876908da885ae53e45adc</sys_package><sys_policy/><sys_replace_on_upgrade>false</sys_replace_on_upgrade><sys_scope display_value="QPR Analytics">82b28cb83bd876908da885ae53e45adc</sys_scope><sys_update_name>sys_ui_section_50d218783b1c76908da885ae53e45aea</sys_update_name><sys_updated_by>shivamkumar.dubey</sys_updated_by><sys_updated_on>2025-09-27 12:34:29</sys_updated_on><sys_user/><title>true</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>-1994272293</payload_hash>
+        <record_name>QPR Dashboard Metadata</record_name>
+        <reverted_from/>
+        <source>b6b28cb83bd876908da885ae53e45ade</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>shivamkumar.dubey</sys_created_by>
+        <sys_created_on>2025-09-27 12:34:30</sys_created_on>
+        <sys_id>dcd218783b1c76908da885ae53e45af0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1998b2aecb80000001</sys_recorded_at>
+        <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+        <sys_updated_on>2025-09-27 12:34:30</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>58d21878231c7690da2b7ef799f23af0</update_guid>
+        <update_guid_history>58d21878231c7690da2b7ef799f23af0:-1994272293</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>shivamkumar.dubey</sys_created_by>
+        <sys_created_on>2025-09-27 13:42:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>136fe1bc94464368878ff82b4206fc40</sys_id>
+        <sys_metadata>50d218783b1c76908da885ae53e45aea</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</sys_name>
+        <sys_package display_value="QPR Analytics" source="x_snc_qpr_analyt_0">82b28cb83bd876908da885ae53e45adc</sys_package>
+        <sys_parent display_value="QPR Dashboard Metadata">518d08343b1c76908da885ae53e45adb</sys_parent>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="QPR Analytics">82b28cb83bd876908da885ae53e45adc</sys_scope>
+        <sys_scope_delete display_value="">8e94180989f64940893550b259d83319</sys_scope_delete>
+        <sys_update_name>sys_ui_section_50d218783b1c76908da885ae53e45aea</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_50d218783b1c76908da885ae53e45aea">dcd218783b1c76908da885ae53e45af0</sys_update_version>
+        <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+        <sys_updated_on>2025-09-27 13:42:22</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

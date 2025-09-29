@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rte_eb_etl_field">
+    <sys_rte_eb_etl_field action="INSERT_OR_UPDATE">
+        <coalesce>false</coalesce>
+        <coercion_action>create</coercion_action>
+        <field>u_latency</field>
+        <name>Latency</name>
+        <sys_class_name>sys_rte_eb_etl_field</sys_class_name>
+        <sys_created_by>shivamkumar.dubey</sys_created_by>
+        <sys_created_on>2025-09-27 12:42:56</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>77b454f83b1c76908da885ae53e45a9d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Latency</sys_name>
+        <sys_package display_value="QPR Analytics" source="x_snc_qpr_analyt_0">82b28cb83bd876908da885ae53e45adc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_rte_eb_definition display_value="QPR Dashboard Metadata Data Mapping_etl_ihub">afb4d4b83b1c76908da885ae53e45a0f</sys_rte_eb_definition>
+        <sys_rte_eb_entity display_value="Source_x_snc_qpr_analyt_0_ihub_import_1ab4d8783b1c76908da885ae53e45ab7">3bb454f83b1c76908da885ae53e45a70</sys_rte_eb_entity>
+        <sys_scope display_value="QPR Analytics">82b28cb83bd876908da885ae53e45adc</sys_scope>
+        <sys_update_name>sys_rte_eb_etl_field_77b454f83b1c76908da885ae53e45a9d</sys_update_name>
+        <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+        <sys_updated_on>2025-09-27 12:42:56</sys_updated_on>
+    </sys_rte_eb_etl_field>
+</record_update>

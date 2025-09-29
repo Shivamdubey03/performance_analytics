@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="52632c383b5c76908da885ae53e45ac6" sys_domain="global" table="x_snc_qpr_analyt_0_qpr_dashboard_metadata" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 13:47:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>16632c383b5c76908da885ae53e45ac9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_qpr_analyt_0_qpr_dashboard_metadata" name="x_snc_qpr_analyt_0_qpr_dashboard_metadata" sys_domain="global" view="59b2a0383b5c76908da885ae53e45aff">52632c383b5c76908da885ae53e45ac6</sys_ui_form>
+            <sys_ui_section caption="Dashboard Info" display_value="Dashboard Info" name="x_snc_qpr_analyt_0_qpr_dashboard_metadata" sys_domain="global" view="59b2a0383b5c76908da885ae53e45aff">d5b2e0383b5c76908da885ae53e45a04</sys_ui_section>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 13:47:00</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 13:47:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>da632c383b5c76908da885ae53e45ac9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_qpr_analyt_0_qpr_dashboard_metadata" name="x_snc_qpr_analyt_0_qpr_dashboard_metadata" sys_domain="global" view="59b2a0383b5c76908da885ae53e45aff">52632c383b5c76908da885ae53e45ac6</sys_ui_form>
+            <sys_ui_section caption="Matrics" display_value="Matrics" name="x_snc_qpr_analyt_0_qpr_dashboard_metadata" sys_domain="global" view="59b2a0383b5c76908da885ae53e45aff">96632c383b5c76908da885ae53e45ac5</sys_ui_section>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 13:47:00</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 13:47:00</sys_created_on>
+            <sys_customer_update>false</sys_customer_update>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>52632c383b5c76908da885ae53e45ac6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="QPR Analytics" source="x_snc_qpr_analyt_0">82b28cb83bd876908da885ae53e45adc</sys_package>
+            <sys_policy/>
+            <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+            <sys_scope display_value="QPR Analytics">82b28cb83bd876908da885ae53e45adc</sys_scope>
+            <sys_update_name>sys_ui_form_sections_52632c383b5c76908da885ae53e45ac6</sys_update_name>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 13:47:00</sys_updated_on>
+            <sys_user/>
+            <view display_value="PQR Form" name="PQR_Form">59b2a0383b5c76908da885ae53e45aff</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

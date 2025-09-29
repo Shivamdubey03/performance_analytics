@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="INSERT_OR_UPDATE">
+        <category display_value="" name="x_snc_qpr_analyt_0_qpr_dashboard_metadata">x_snc_qpr_analyt_0_qpr_dashboard_metadata</category>
+        <maximum_digits>3</maximum_digits>
+        <number>1</number>
+        <prefix>QPR</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>shivamkumar.dubey</sys_created_by>
+        <sys_created_on>2025-09-27 12:11:23</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>a18d48343b1c76908da885ae53e45a18</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>QPR</sys_name>
+        <sys_package display_value="QPR Analytics" source="x_snc_qpr_analyt_0">82b28cb83bd876908da885ae53e45adc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="QPR Analytics">82b28cb83bd876908da885ae53e45adc</sys_scope>
+        <sys_update_name>sys_number_a18d48343b1c76908da885ae53e45a18</sys_update_name>
+        <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+        <sys_updated_on>2025-09-27 12:11:23</sys_updated_on>
+    </sys_number>
+</record_update>

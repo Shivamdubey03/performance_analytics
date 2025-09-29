@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="System Import Sets">import_sets</application>
+        <assessment/>
+        <content_page/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>QPR Dashboard Metadata Data Mapping</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_snc_qpr_analyt_0_ihub_import_1ab4d8783b1c76908da885ae53e45ab7</name>
+        <order>1100</order>
+        <override_menu_roles>false</override_menu_roles>
+        <populate_view/>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>internal</roles>
+        <survey/>
+        <survey_overwrite>true</survey_overwrite>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>shivamkumar.dubey</sys_created_by>
+        <sys_created_on>2025-09-27 12:52:15</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>14e690f03bd876907c1a85ae53e45aaa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>QPR Dashboard Metadata Data Mapping</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="QPR Analytics" source="x_snc_qpr_analyt_0">82b28cb83bd876908da885ae53e45adc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="QPR Analytics">82b28cb83bd876908da885ae53e45adc</sys_scope>
+        <sys_update_name>sys_app_module_14e690f03bd876907c1a85ae53e45aaa</sys_update_name>
+        <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+        <sys_updated_on>2025-09-27 12:52:15</sys_updated_on>
+        <timeline_page/>
+        <title>QPR Dashboard Metadata Data Mapping</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+</record_update>

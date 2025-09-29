@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_transform_map">
+    <sys_transform_map action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <copy_empty_fields>false</copy_empty_fields>
+        <create_new_record_on_empty_coalesce_fields>false</create_new_record_on_empty_coalesce_fields>
+        <enforce_mandatory_fields>No</enforce_mandatory_fields>
+        <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata_transform_map</name>
+        <order>100</order>
+        <reference_read_replica>false</reference_read_replica>
+        <run_business_rules>false</run_business_rules>
+        <run_script>false</run_script>
+        <script><![CDATA[/** * For variables go to: http://wiki.service-now.com/index.php?title=Import_Sets_portal **/ ]]></script>
+        <source_table>x_snc_qpr_analyt_0_1758972944022</source_table>
+        <sys_class_name>sys_transform_map</sys_class_name>
+        <sys_created_by>shivamkumar.dubey</sys_created_by>
+        <sys_created_on>2025-09-27 12:11:32</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>ff8d48f03b1c76908da885ae53e45a29</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_qpr_analyt_0_qpr_dashboard_metadata_transform_map</sys_name>
+        <sys_package display_value="QPR Analytics" source="x_snc_qpr_analyt_0">82b28cb83bd876908da885ae53e45adc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="QPR Analytics">82b28cb83bd876908da885ae53e45adc</sys_scope>
+        <sys_update_name>sys_transform_map_ff8d48f03b1c76908da885ae53e45a29</sys_update_name>
+        <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+        <sys_updated_on>2025-09-27 12:11:32</sys_updated_on>
+        <target_table>x_snc_qpr_analyt_0_qpr_dashboard_metadata</target_table>
+    </sys_transform_map>
+</record_update>

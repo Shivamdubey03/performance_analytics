@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="518d08343b1c76908da885ae53e45adb" label="QPR Dashboard Metadata" max_length="40" name="x_snc_qpr_analyt_0_qpr_dashboard_metadata" type="collection">
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Quality" max_length="40" name="quality" type="choice">
+            <choice>
+                <element inactive="true" inactive_on_update="true" label="PowerBI" sequence="1" value="PowerBI"/>
+                <element inactive="true" inactive_on_update="true" label="Microstrategy" sequence="0" value="Microstrategy"/>
+                <element inactive_on_update="false" label="Red" sequence="1" value="red"/>
+                <element inactive_on_update="false" label="Green" sequence="0" value="green"/>
+                <element inactive="true" inactive_on_update="true" label="Tableau" sequence="2" value="Tableau"/>
+                <element inactive_on_update="false" label="Yellow" sequence="2" value="yellow"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Primary Value Driver" max_length="255" name="primary_value_driver" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Vertical" max_length="100" name="vertical" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Parent Dashboard Name" max_length="255" name="parent_dashboard_name" type="string"/>
+        <element attributes="encode_utf8=false" label="Owner Team" max_length="32" name="owner_team" reference="cmn_department" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Dashboard ID" mandatory="true" max_length="40" name="dashboard_id" type="string"/>
+        <element label="Latency" max_length="40" name="latency" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Dashboard Name" mandatory="true" max_length="255" name="dashboard_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Sentiment" max_length="255" name="sentiment" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Scope" max_length="40" name="scope" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Impact Measurement Dashboard" sequence="0" value="Impact Measurement Dashboard"/>
+                <element inactive_on_update="false" label="Sales  Play Assist" sequence="0" value="Sales  Play Assist"/>
+                <element inactive_on_update="false" label="CO KPI Manager Dash" sequence="0" value="CO KPI Manager Dash"/>
+                <element inactive_on_update="false" label="Bookings Dashboard" sequence="0" value="Bookings Dashboard"/>
+                <element inactive_on_update="false" label="Customer Dashboard Index" sequence="0" value="Customer Dashboard Index"/>
+                <element inactive_on_update="false" label="Procurement Dashboard" sequence="0" value="Procurement Dashboard"/>
+                <element inactive_on_update="false" label="Seller Guidance Index" sequence="0" value="Seller Guidance Index"/>
+                <element inactive_on_update="false" label="Y" value="y"/>
+                <element inactive_on_update="false" label="Customer Health Overview" sequence="0" value="Customer Health Overview"/>
+                <element inactive_on_update="false" label="Global Parent Card" sequence="0" value="Global Parent Card"/>
+                <element inactive_on_update="false" label="N" value="n"/>
+                <element inactive_on_update="false" label="Seller ES Revenue Dashboard" sequence="0" value="Seller ES Revenue Dashboard"/>
+                <element inactive_on_update="false" label="Account Dashboard Overview" sequence="0" value="Account Dashboard Overview"/>
+                <element inactive_on_update="false" label="ServiceNow KPI Dashboard" sequence="0" value="ServiceNow KPI Dashboard"/>
+                <element inactive_on_update="false" label="Data Center Dashboard" sequence="0" value="Data Center Dashboard"/>
+                <element inactive_on_update="false" label="Renewals - Trends" sequence="0" value="Renewals - Trends"/>
+                <element inactive_on_update="false" label="Customer Dashboard - GP" sequence="0" value="Customer Dashboard - GP"/>
+                <element inactive_on_update="false" label="Customer Renewal Overview" sequence="0" value="Customer Renewal Overview"/>
+                <element inactive_on_update="false" label="CXO relationship Dashboard" sequence="0" value="CXO relationship Dashboard"/>
+                <element inactive_on_update="false" label="Customer Renewal Index" sequence="0" value="Customer Renewal Index"/>
+                <element inactive_on_update="false" label="Utilization 2.0" sequence="0" value="Utilization 2.0"/>
+                <element inactive_on_update="false" label="NPS" sequence="0" value="NPS"/>
+                <element inactive_on_update="false" label="Renewals Dashboard" sequence="0" value="Renewals Dashboard"/>
+                <element inactive_on_update="false" label="cRPO Dashboard" sequence="0" value="cRPO Dashboard"/>
+                <element inactive_on_update="false" label="Customer Dashboard Overview" sequence="0" value="Customer Dashboard Overview"/>
+                <element inactive_on_update="false" label="Badge Dashboard" sequence="0" value="Badge Dashboard"/>
+                <element inactive_on_update="false" label="Customer Experience Dashboard" sequence="0" value="Customer Experience Dashboard"/>
+                <element inactive_on_update="false" label="Engagement Index" sequence="0" value="Engagement Index"/>
+                <element inactive_on_update="false" label="Seller Guidance Overview" sequence="0" value="Seller Guidance Overview"/>
+                <element inactive_on_update="false" label="Impact Metrics Dash" sequence="0" value="Impact Metrics Dash"/>
+                <element inactive_on_update="false" label="Project Health Dash" sequence="0" value="Project Health Dash"/>
+                <element inactive_on_update="false" label="Account Plan Dashboard" sequence="0" value="Account Plan Dashboard"/>
+                <element inactive_on_update="false" label="Customer Card" sequence="0" value="Customer Card"/>
+                <element inactive_on_update="false" label="Customer Dashboard - Engagements" sequence="0" value="Customer Dashboard - Engagements"/>
+                <element inactive_on_update="false" label="Customer Excellence Group Dashboard" sequence="0" value="Customer Excellence Group Dashboard"/>
+                <element inactive_on_update="false" label="Customer Dashboard - Mobile" sequence="0" value="Customer Dashboard - Mobile"/>
+                <element inactive_on_update="false" label="Accounts Payable Dashboard" sequence="0" value="Accounts Payable Dashboard"/>
+                <element inactive_on_update="false" label="GP Mobile Dashboard" sequence="0" value="GP Mobile Dashboard"/>
+                <element inactive_on_update="false" label="M" value="m"/>
+                <element inactive_on_update="false" label="Customer Health Index" sequence="0" value="Customer Health Index"/>
+            </choice>
+        </element>
+        <element label="Parent Flag" max_length="40" name="parent_flag" type="boolean"/>
+        <element attributes="encode_utf8=false" label="Product Manager" max_length="32" name="product_manager" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Platform" mandatory="true" max_length="40" name="platform" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Usage Intelligence" sequence="0" value="Usage Intelligence"/>
+                <element inactive_on_update="false" label="Usage Intelligence" sequence="9" value="Usage Intelligence"/>
+                <element inactive_on_update="false" label="Tableau" sequence="5" value="tableau"/>
+                <element inactive_on_update="false" label="BuildTools" sequence="0" value="buildtools"/>
+                <element inactive="true" inactive_on_update="true" label="Green" sequence="0" value="Green"/>
+                <element inactive="true" inactive_on_update="true" label="Red" sequence="1" value="Red"/>
+                <element inactive_on_update="false" label="Next Experience" sequence="0" value="Next Experience"/>
+                <element inactive_on_update="false" label="Microstrategy" sequence="1" value="microstrategy"/>
+                <element inactive_on_update="false" label="UTG Tableau" sequence="7" value="utg_tableau"/>
+                <element inactive_on_update="false" label="UTG Tableau" sequence="10" value="UTG Tableau"/>
+                <element inactive_on_update="false" label="Next Experience" sequence="8" value="Next Experience"/>
+                <element inactive_on_update="false" label="UTG Tableau" sequence="0" value="UTG Tableau"/>
+                <element inactive_on_update="false" label="Next Experience" sequence="2" value="next_experience"/>
+                <element inactive_on_update="false" label="Usage Intelligence" sequence="6" value="usage_intelligence"/>
+                <element inactive_on_update="false" label="NowSupport" sequence="3" value="nowsupport"/>
+                <element inactive="true" inactive_on_update="true" label="Yellow" sequence="2" value="Yellow"/>
+                <element inactive_on_update="false" label="PowerBI" sequence="4" value="powerbi"/>
+            </choice>
+        </element>
+        <element label="Target MAU" max_length="40" name="target_mau" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Adoption Status" mandatory="true" max_length="40" name="adoption_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Adopted" value="adopted"/>
+                <element inactive_on_update="false" label="Deprecated" value="deprecated"/>
+                <element inactive_on_update="false" label="Planned" value="planned"/>
+                <element inactive_on_update="false" label="Onboarding" value="onboarding"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="owner_team"/>
+        </index>
+        <index name="index2">
+            <element name="product_manager"/>
+        </index>
+    </element>
+</database>

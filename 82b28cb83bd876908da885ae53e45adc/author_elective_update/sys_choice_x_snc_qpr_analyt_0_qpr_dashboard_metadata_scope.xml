@@ -1,0 +1,781 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="scope" table="x_snc_qpr_analyt_0_qpr_dashboard_metadata" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>scope</element>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:27</sys_created_on>
+            <sys_customer_update>false</sys_customer_update>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>scope</sys_name>
+            <sys_package display_value="QPR Analytics" source="x_snc_qpr_analyt_0">82b28cb83bd876908da885ae53e45adc</sys_package>
+            <sys_policy/>
+            <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+            <sys_scope display_value="QPR Analytics">82b28cb83bd876908da885ae53e45adc</sys_scope>
+            <sys_update_name>sys_choice_x_snc_qpr_analyt_0_qpr_dashboard_metadata_scope</sys_update_name>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:27</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>M</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:27</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:27</sys_updated_on>
+            <value>m</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>N</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:27</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:27</sys_updated_on>
+            <value>n</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Y</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:27</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:27</sys_updated_on>
+            <value>y</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Account Dashboard Overview</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:37</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:37</sys_updated_on>
+            <value>Account Dashboard Overview</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Account Plan Dashboard</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:34</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:34</sys_updated_on>
+            <value>Account Plan Dashboard</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Accounts Payable Dashboard</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:38</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:38</sys_updated_on>
+            <value>Accounts Payable Dashboard</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Badge Dashboard</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:39</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:39</sys_updated_on>
+            <value>Badge Dashboard</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Bookings Dashboard</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:38</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:38</sys_updated_on>
+            <value>Bookings Dashboard</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>CO KPI Manager Dash</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:34</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:34</sys_updated_on>
+            <value>CO KPI Manager Dash</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>cRPO Dashboard</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:38</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:38</sys_updated_on>
+            <value>cRPO Dashboard</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Customer Card</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:34</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:34</sys_updated_on>
+            <value>Customer Card</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Customer Dashboard - Engagements</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:34</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:34</sys_updated_on>
+            <value>Customer Dashboard - Engagements</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Customer Dashboard - GP</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:34</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:34</sys_updated_on>
+            <value>Customer Dashboard - GP</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Customer Dashboard - Mobile</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:34</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:34</sys_updated_on>
+            <value>Customer Dashboard - Mobile</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Customer Dashboard Index</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:35</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:35</sys_updated_on>
+            <value>Customer Dashboard Index</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Customer Dashboard Overview</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:35</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:35</sys_updated_on>
+            <value>Customer Dashboard Overview</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Customer Excellence Group Dashboard</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:35</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:35</sys_updated_on>
+            <value>Customer Excellence Group Dashboard</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Customer Experience Dashboard</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:35</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:35</sys_updated_on>
+            <value>Customer Experience Dashboard</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Customer Health Index</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:35</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:35</sys_updated_on>
+            <value>Customer Health Index</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Customer Health Overview</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:35</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:35</sys_updated_on>
+            <value>Customer Health Overview</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Customer Renewal Index</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:36</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:36</sys_updated_on>
+            <value>Customer Renewal Index</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Customer Renewal Overview</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:36</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:36</sys_updated_on>
+            <value>Customer Renewal Overview</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>CXO relationship Dashboard</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:36</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:36</sys_updated_on>
+            <value>CXO relationship Dashboard</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Data Center Dashboard</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:38</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:38</sys_updated_on>
+            <value>Data Center Dashboard</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Engagement Index</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:35</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:35</sys_updated_on>
+            <value>Engagement Index</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Global Parent Card</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:36</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:36</sys_updated_on>
+            <value>Global Parent Card</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>GP Mobile Dashboard</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:36</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:36</sys_updated_on>
+            <value>GP Mobile Dashboard</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Impact Measurement Dashboard</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:36</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:36</sys_updated_on>
+            <value>Impact Measurement Dashboard</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Impact Metrics Dash</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:36</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:36</sys_updated_on>
+            <value>Impact Metrics Dash</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>NPS</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:37</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:37</sys_updated_on>
+            <value>NPS</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Procurement Dashboard</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:38</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:38</sys_updated_on>
+            <value>Procurement Dashboard</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Project Health Dash</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:37</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:37</sys_updated_on>
+            <value>Project Health Dash</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Renewals - Trends</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:37</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:37</sys_updated_on>
+            <value>Renewals - Trends</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Renewals Dashboard</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:37</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:37</sys_updated_on>
+            <value>Renewals Dashboard</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Sales  Play Assist</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:37</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:37</sys_updated_on>
+            <value>Sales  Play Assist</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Seller ES Revenue Dashboard</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:37</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:37</sys_updated_on>
+            <value>Seller ES Revenue Dashboard</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Seller Guidance Index</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:35</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:35</sys_updated_on>
+            <value>Seller Guidance Index</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Seller Guidance Overview</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:36</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:36</sys_updated_on>
+            <value>Seller Guidance Overview</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>ServiceNow KPI Dashboard</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:38</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:38</sys_updated_on>
+            <value>ServiceNow KPI Dashboard</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>scope</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Utilization 2.0</label>
+            <language>en</language>
+            <name>x_snc_qpr_analyt_0_qpr_dashboard_metadata</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>shivamkumar.dubey</sys_created_by>
+            <sys_created_on>2025-09-27 12:11:37</sys_created_on>
+            <sys_domain>286a0d20db697050c1b843c813961957</sys_domain>
+            <sys_domain_path>!!!/+*^/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+            <sys_updated_on>2025-09-27 12:11:37</sys_updated_on>
+            <value>Utilization 2.0</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

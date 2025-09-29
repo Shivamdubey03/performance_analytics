@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rte_eb_field_mapping">
+    <sys_rte_eb_field_mapping action="INSERT_OR_UPDATE">
+        <order>100</order>
+        <referenced_sys_rte_eb_entity/>
+        <source_sys_rte_eb_field display_value="sn_ihub_target_quality">a1d6907c3b1c76908da885ae53e45adb</source_sys_rte_eb_field>
+        <sys_class_name>sys_rte_eb_field_mapping</sys_class_name>
+        <sys_created_by>shivamkumar.dubey</sys_created_by>
+        <sys_created_on>2025-09-27 12:52:06</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>cad6d07c3b1c76908da885ae53e45a6f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="QPR Analytics" source="x_snc_qpr_analyt_0">82b28cb83bd876908da885ae53e45adc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_rte_eb_definition display_value="QPR Dashboard Metadata Data Mapping_etl_ihub">afb4d4b83b1c76908da885ae53e45a0f</sys_rte_eb_definition>
+        <sys_rte_eb_entity_mapping display_value="IHUB_TEMP_TARGET_MAPPING">8ed6d07c3b1c76908da885ae53e45a64</sys_rte_eb_entity_mapping>
+        <sys_scope display_value="QPR Analytics">82b28cb83bd876908da885ae53e45adc</sys_scope>
+        <sys_update_name>sys_rte_eb_field_mapping_cad6d07c3b1c76908da885ae53e45a6f</sys_update_name>
+        <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+        <sys_updated_on>2025-09-27 12:52:06</sys_updated_on>
+        <target_sys_rte_eb_field display_value="Quality">4cc454f83b1c76908da885ae53e45aad</target_sys_rte_eb_field>
+    </sys_rte_eb_field_mapping>
+</record_update>

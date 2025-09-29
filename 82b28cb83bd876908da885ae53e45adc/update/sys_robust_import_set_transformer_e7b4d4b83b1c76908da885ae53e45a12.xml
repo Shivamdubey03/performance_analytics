@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_robust_import_set_transformer">
+    <sys_robust_import_set_transformer action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <batch_size>10</batch_size>
+        <description>RTE definition for QPR Dashboard Metadata Data Mapping</description>
+        <name>QPR Dashboard Metadata Data Mapping_rte_ihub</name>
+        <properties/>
+        <robust_transform_engine display_value="QPR Dashboard Metadata Data Mapping_etl_ihub">afb4d4b83b1c76908da885ae53e45a0f</robust_transform_engine>
+        <source_table>x_snc_qpr_analyt_0_ihub_import_1ab4d8783b1c76908da885ae53e45ab7</source_table>
+        <sys_class_name>sys_robust_import_set_transformer</sys_class_name>
+        <sys_created_by>shivamkumar.dubey</sys_created_by>
+        <sys_created_on>2025-09-27 12:42:55</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>e7b4d4b83b1c76908da885ae53e45a12</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>QPR Dashboard Metadata Data Mapping_rte_ihub</sys_name>
+        <sys_package display_value="QPR Analytics" source="x_snc_qpr_analyt_0">82b28cb83bd876908da885ae53e45adc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="QPR Analytics">82b28cb83bd876908da885ae53e45adc</sys_scope>
+        <sys_update_name>sys_robust_import_set_transformer_e7b4d4b83b1c76908da885ae53e45a12</sys_update_name>
+        <sys_updated_by>shivamkumar.dubey</sys_updated_by>
+        <sys_updated_on>2025-09-27 12:42:55</sys_updated_on>
+        <verbose>false</verbose>
+    </sys_robust_import_set_transformer>
+</record_update>
